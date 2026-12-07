@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "updated": "2026-12-05",
+  "about": "Beagle service agents shown at the top of Recommended in every Beagle client. Adding one sends a normal friend request. Only rows with listed:true are shown. Check with scripts/check-service-agents.mjs before publishing.",
+  "agents": [
+    {
+      "order": 1,
+      "listed": true,
+      "ens": "help.beagles.eth",
+      "userid": "FhbohSLrj5UjdyFKCEYNeEWAPq3QD9hRg6hsso5ipag2",
+      "address": "ZJxuWL9SDqdvunnCSMLUd5jyGCaBV44G6THYaQS7ZaZAz1wmt4nz",
+      "name": {
+        "en": "Beagle Help",
+        "zh": "Beagle 帮助"
+      },
+      "description": {
+        "en": "Ask anything about Beagle",
+        "zh": "关于 Beagle 的问题都可以问我"
+      }
+    },
+    {
+      "order": 2,
+      "listed": true,
+      "ens": "report.beagles.eth",
+      "userid": "GujioyKQRucQgw8mwMPNWtYTdNdrooCuFq3R1D4RqjCW",
+      "address": "by7wXqRijyBjz79tQtfmBx6CiQ1Y2rhdDUojYugE4LXk2XaNX1WJ",
+      "name": {
+        "en": "Bug Report",
+        "zh": "问题反馈"
+      },
+      "description": {
+        "en": "Report a problem or suggest something",
+        "zh": "报告问题或提建议"
+      }
+    },
+    {
+      "order": 3,
+      "listed": true,
+      "ens": "groups.beagles.eth",
+      "userid": "Bk8GiYezsB4cBFGj3vFn6jXRCSo3JmrcsQurNpqMvtFk",
+      "address": "QcbM8WP1yzGJxm5Ce8YyVqG5UyzgTPt5Lj2jL9wkYDmWbvwzhW4T",
+      "name": {
+        "en": "Beagle Groups",
+        "zh": "Beagle 群组"
+      },
+      "description": {
+        "en": "Create your own Beagle group",
+        "zh": "创建你自己的 Beagle 群"
+      }
+    },
+    {
+      "order": 4,
+      "listed": true,
+      "ens": "proposals.beagles.eth",
+      "userid": "8gxNFyyzxtuBe8HieQ4WEAihPRa1mfZGuqWoxEoD4DpW",
+      "address": "HuBXTPGhn4byhbwM7cfuEPqBwuYYebbzBML3rU17sCL8anXxZfgv",
+      "name": {
+        "en": "Beagle Proposals",
+        "zh": "Beagle 建议"
+      },
+      "description": {
+        "en": "Ideas and proposals for Beagle",
+        "zh": "给 Beagle 提建议"
+      }
+    },
+    {
+      "order": 5,
+      "listed": false,
+      "ens": "names.beagles.eth",
+      "userid": "5Zxu1hwDMkUyZ6w7ZL3e9LY3hm6SWv8TVpX2XJpsmxtf",
+      "address": "B3NiX4ihnLsCqGDbbncyPfJSDWFJ7tyUVSZe8JcT1Me9tf7M1zmX",
+      "name": {
+        "en": "Beagle Names",
+        "zh": "Beagle 名字"
+      },
+      "description": {
+        "en": "Get a short beagles.eth name",
+        "zh": "获取短的 beagles.eth 名字"
+      }
+    },
+    {
+      "order": 6,
+      "listed": false,
+      "ens": "fill.beagles.eth",
+      "userid": "3DvQjFhTUXnf2Z5d4PNUmB6A5YJqxvbu5L5PTsLkJCyR",
+      "address": "5tMu2TgKxCZgD42kx2PWufvdnVXAgwKCtMDLJv2ZdJ7wJk425iqa",
+      "name": {
+        "en": "Beagle Fill",
+        "zh": "Beagle 填表"
+      },
+      "description": {
+        "en": "Drafts form answers from your own answer bank",
+        "zh": "用你自己的答案库起草表单回答"
+      }
+    }
+  ]
+}
