@@ -1,0 +1,32 @@
+name: assemble-android-apk-parts
+# Joins <final_name>.part* assets of a release into one APK (uploads from some
+# networks fail on large files with "bad record MAC"; 4 MB parts go through),
+# checks the sha256, uploads the APK and deletes the parts.
+on:
+  workflow_dispatch:
+    inputs:
+      tag: { description: "release tag, e.g. android-v1.4.132", required: true }
+      final_name: { description: "e.g. BeagleChat-1.4.132-177-arm64.apk", required: true }
+      expected_sha256: { description: "sha256 of the whole APK", required: false }
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ inputs.tag }}
+      NAME: ${{ inputs.final_name }}
+      SHA: ${{ inputs.expected_sha256 }}
+    steps:
+      - run: |
+          set -euo pipefail
+          mkdir parts && cd parts
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern "$NAME.part*"
+          ls -l
+          cat $(ls "$NAME".part* | sort) > "../$NAME"
+          cd ..
+          got=$(sha256sum "$NAME" | cut -d' ' -f1); echo "sha256 $got"
+          if [ -n "$SHA" ] && [ "$got" != "$SHA" ]; then echo "sha256 mismatch"; exit 1; fi
+          gh release upload "$TAG" "$NAME" --repo "$GITHUB_REPOSITORY" --clobber
+          for p in $(ls parts); do gh release delete-asset "$TAG" "$p" --repo "$GITHUB_REPOSITORY" -y; done
