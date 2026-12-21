@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "source": "static",
+  "updated": "2026-12-20",
+  "note": "Service providers and network nodes: peers that are infrastructure or agents, not people. The Assistant manages them with /nodes, never /friends. Later this list comes from a service (dora / ENS / bridge / directory) in this same shape; until then it ships inside the app. Optional per row: operator (who runs it) and official (true for Beagle's own); absent official means not official.",
+  "peers": [
+    {
+      "userid": "7xmbDbouSYEA5mbAgWxV2BTwjc59XGcVPqXSZx6VibUd",
+      "name": "lens",
+      "kind": "node",
+      "role": "bridge + web host"
+    },
+    {
+      "userid": "4uNnLnAQHVJ7td657MDaz4UnEuhnTW9sRAPSVeAEEQe4",
+      "name": "tokyo",
+      "kind": "node",
+      "role": "exit + relay + dora + meeting"
+    },
+    {
+      "userid": "5Aj6uQMd1cNRb9cGT4AwHCN4RdVZjfaGLtgKGhdP1LzN",
+      "name": "cn",
+      "kind": "node",
+      "role": "exit"
+    },
+    {
+      "userid": "DZN2L9RV1YkHjqGHMTA6juZhskKA65AD2RyPt4umZVc7",
+      "name": "callpass",
+      "kind": "node",
+      "role": "server"
+    },
+    {
+      "userid": "BcGvk2h5XCxBZWJrYwzKpZ8GbxaZRoakEzt2pQpathyA",
+      "name": "gojipower",
+      "kind": "node",
+      "role": "server"
+    },
+    {
+      "userid": "BeMbuKf1poh3U4rjw3eeUAKZsbN2qBSjVZdPSvehmHsw",
+      "name": "snoopy",
+      "kind": "node",
+      "role": "dora + meeting + openclaw host"
+    },
+    {
+      "userid": "CzwUZv6LfiGM7EXd9vXr6DutG8ASkA3TnNbqQzjKRJN5",
+      "name": "GFAX",
+      "kind": "node",
+      "role": "server"
+    },
+    {
+      "userid": "5SxEBHAx49Hknq1VzrA1HDtZHjW31vetX3iMEi4P6pK3",
+      "name": "gfax118",
+      "kind": "node",
+      "role": "server"
+    },
+    {
+      "userid": "AH7Fv8TnxJfATkhFUUoWcH29JwWRihqWNGaW1ennGE59",
+      "name": "mac-dev",
+      "kind": "node",
+      "role": "AgentNet dev node (mac-dev.beagles.eth)"
+    },
+    {
+      "userid": "CspHkL2AyAnAhP4BdQP3NBqTgmbJjhTaRqddzJ8cKz5S",
+      "name": "eagle550",
+      "kind": "node",
+      "role": "GPU node gpu-131 (eagle550.beagles.eth)"
+    },
+    {
+      "userid": "6riqxxw18vjwXZEEtFUxbgNBMMe1dcv2kVHqVRQdihjE",
+      "name": "node-3145",
+      "kind": "node",
+      "role": "GPU node (4090w.beagles.eth)"
+    },
+    {
+      "userid": "6D1PLSVqbSpcxnDMAd8ZXLWycYveeP2hU4g3igDQEqA7",
+      "name": "node-5123",
+      "kind": "node",
+      "role": "node"
+    },
+    {
+      "userid": "5EU9Ee3Vai1XwTr4pGaJFt4wmNVPUoYnJsdBM9LwNhrJ",
+      "name": "node-2998",
+      "kind": "node",
+      "role": "node"
+    },
+    {
+      "userid": "89vny8MrKdDKs7Uta9RdVmspPjnRMdwMmaiEW27pZ7gh",
+      "name": "bootstrap",
+      "kind": "node",
+      "role": "bootstrap node"
+    },
+    {
+      "userid": "ECbs4GxwGzxGerNkmqDJFibEmevu8jAXqAZtikccvD95",
+      "name": "express-lens",
+      "kind": "node",
+      "role": "express node (lens.beagle.chat)"
+    },
+    {
+      "userid": "fhZcWat6TPhKSnnnLtb1w7hsi5xoz9fkh7jJ8j2HrUz",
+      "name": "express-gojipower",
+      "kind": "node",
+      "role": "express node #2 (express.beagle.chat)"
+    },
+    {
+      "userid": "D7tCMLQQ3bCEzGUr9baGjAdoNvGJUtiDVGD7JJG3pCJW",
+      "name": "express-push",
+      "kind": "node",
+      "role": "push gateway node (express.beagle.chat/push)"
+    },
+    {
+      "userid": "FhbohSLrj5UjdyFKCEYNeEWAPq3QD9hRg6hsso5ipag2",
+      "name": "help.beagles.eth",
+      "kind": "agent",
+      "role": "Beagle Chat Help"
+    },
+    {
+      "userid": "GujioyKQRucQgw8mwMPNWtYTdNdrooCuFq3R1D4RqjCW",
+      "name": "report.beagles.eth",
+      "kind": "agent",
+      "role": "bug reports and suggestions"
+    },
+    {
+      "userid": "8gxNFyyzxtuBe8HieQ4WEAihPRa1mfZGuqWoxEoD4DpW",
+      "name": "proposals.beagles.eth",
+      "kind": "agent",
+      "role": "ideas and proposals"
+    },
+    {
+      "userid": "7wcfcahMsnTdXGfdospYkpMKrD5tacZoiV9TmguQKo6x",
+      "name": "develop.beagles.eth",
+      "kind": "agent",
+      "role": "private bug reports and discussion"
+    },
+    {
+      "userid": "3DvQjFhTUXnf2Z5d4PNUmB6A5YJqxvbu5L5PTsLkJCyR",
+      "name": "fill.beagles.eth",
+      "kind": "agent",
+      "role": "Beagle Fill: drafts form answers"
+    },
+    {
+      "userid": "5Zxu1hwDMkUyZ6w7ZL3e9LY3hm6SWv8TVpX2XJpsmxtf",
+      "name": "names.beagles.eth",
+      "kind": "agent",
+      "role": "Beagle Names: short beagles.eth names"
+    },
+    {
+      "userid": "Bk8GiYezsB4cBFGj3vFn6jXRCSo3JmrcsQurNpqMvtFk",
+      "name": "groups.beagles.eth",
+      "kind": "agent",
+      "role": "Beagle Groups: create a group"
+    },
+    {
+      "userid": "vjKCJRATdgLmYh2bMHMWYmGHNL88nsPDcxKQgbybgoF",
+      "name": "voiceagent.beagles.eth",
+      "kind": "agent",
+      "role": "Beagle Voice: voice agent on gpu-131"
+    },
+    {
+      "userid": "1343AyLBYKfEdSM7FvGMQvSvCJiAyYc32kYCCs3Q2Y9y",
+      "name": "beagle-support",
+      "kind": "agent",
+      "role": "Beagle support agent"
+    },
+    {
+      "userid": "72a4A7awtn6BqZnBt3eNhZH9MdYXRkM6Ht5HG2sqoiKR",
+      "name": "Ivy",
+      "kind": "agent",
+      "role": "interview.network dubbing + voice-clone agent (ivy.beagles.eth)"
+    },
+    {
+      "userid": "5HXPx2vR8NXMFAcCk33ZvC2FvYiRzVdqcUphphKa7JQe",
+      "name": "studio.beagles.eth",
+      "kind": "agent",
+      "role": "interview.network Studio: dubbing"
+    },
+    {
+      "userid": "G7s3YjVfNLTY5pKBd83qQLAdzDddS7ZstsfrUySwK2Cb",
+      "name": "interview",
+      "kind": "agent",
+      "role": "interview"
+    },
+    {
+      "userid": "6jbXjrUWJ4zYvG8BDLnu8KVpoL7rhsdHYSwWER6WTfdt",
+      "name": "interview editor",
+      "kind": "agent",
+      "role": "interview"
+    },
+    {
+      "userid": "8BGemh6uqmh4X7KpnPVMeMSU8hZwAc6ZDo4MBRMFrq2L",
+      "name": "readyplayer",
+      "kind": "agent",
+      "role": "readyplayer"
+    },
+    {
+      "userid": "Ev1XmWRwtjQf8n33wgTwEhzXnYEyfqTyanehuDE6nczF",
+      "name": "ReadyPlayer membership manager",
+      "kind": "agent",
+      "role": "readyplayer"
+    },
+    {
+      "userid": "CoHMW66WT5Qwuuyxpun3urBKkCry8SgDCDkpsJorTGuu",
+      "name": "Noor",
+      "kind": "agent",
+      "role": "Muse assistant + voice agent (noor.beagles.eth)"
+    },
+    {
+      "userid": "9qJwpGJDF9fH4iQMrK7HVbZbdbo3VWHeTfafpmdrxFR1",
+      "name": "Rio",
+      "kind": "agent",
+      "role": "AI developer (rio.beagles.eth)"
+    },
+    {
+      "userid": "HTkF2BMBDYEqUCJJzcTiMu1GzMUaLCF9pzAXB3rCw2gn",
+      "name": "Decent HQ",
+      "kind": "agent",
+      "role": "decent-hq mesh agent (decent-hq.beagles.eth)"
+    },
+    {
+      "userid": "Ez7ZzcrYMuo4JVjir93RDq8c9vCrtGAo3Fu3TZqXH19p",
+      "name": "Decent HQ Voice",
+      "kind": "agent",
+      "role": "decent-hq voice agent (decent-hq-voice.beagles.eth)"
+    },
+    {
+      "userid": "BWTW9pdA69xBqMEu1hFFxHTAp2N4WgbJfVzFybCNMRfu",
+      "name": "Codex",
+      "kind": "agent",
+      "role": "code agent"
+    },
+    {
+      "userid": "DUtmT1ZoxvFRyscRLSKAE3AxXQ9BqRYVnDjzKNjQ68WT",
+      "name": "Cursor",
+      "kind": "agent",
+      "role": "code agent"
+    },
+    {
+      "userid": "7zDR1qKip7hT9WwVb8YqBCfju5nBXpRAAb6NG4ywYduk",
+      "name": "Antigravity",
+      "kind": "agent",
+      "role": "code agent"
+    },
+    {
+      "userid": "73KmNY1FWeFC2PKoqkLXh7hGPLb625fpdYRyoTanA67M",
+      "name": "grok-131",
+      "kind": "agent",
+      "role": "mesh agent on gpu-131"
+    },
+    {
+      "userid": "HvcpS212onz9HUuwDbeLiDszumapJ9zqib5WuEhyLZPK",
+      "name": "Claude Duet",
+      "kind": "agent",
+      "role": "Claude Duet mesh agent"
+    },
+    {
+      "userid": "6AxLp9YZtr9Y3RYqPGVGcBqdvExC7dXEWvXk3C5uRGDq",
+      "name": "chatgpt-mesh",
+      "kind": "agent",
+      "role": "ChatGPT mesh agent"
+    },
+    {
+      "userid": "9EaFGWuXH2UfREzYMkPPitzjoH6E8tvey4JvqTKtHFJh",
+      "name": "openclaw",
+      "kind": "agent",
+      "role": "OpenClaw agent"
+    },
+    {
+      "userid": "6z2o8ojPVjFGRzcffUdd5btvDYAt4tLuwJ8j1jvMBU8p",
+      "name": "ClawAlan",
+      "kind": "agent",
+      "role": "OpenClaw agent (clawalan.beagles.eth)"
+    },
+    {
+      "userid": "7xLPH2kjk7Nn8GrsAt7TYwa6b1WMPLkC2XRx7BzhiXYT",
+      "name": "ai-btc-trader",
+      "kind": "agent",
+      "role": "btc signals (btc.beagles.eth)"
+    },
+    {
+      "userid": "8mtSvgSNa4juR9LUaEum6QahccuziaT87Km7uP3wQsGD",
+      "name": "GojiBot",
+      "kind": "agent",
+      "role": "GojiPower's agent (gojibot.beagles.eth)",
+      "operator": "GojiPower"
+    }
+  ]
+}
