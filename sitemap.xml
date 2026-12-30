@@ -151,6 +151,16 @@
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://beagle.chat/zh/privacy/" />
 </url>
 <url>
+<loc>https://beagle.chat/en/licenses/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://beagle.chat/en/licenses/" />
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://beagle.chat/zh/licenses/" />
+</url>
+<url>
+<loc>https://beagle.chat/zh/licenses/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://beagle.chat/en/licenses/" />
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://beagle.chat/zh/licenses/" />
+</url>
+<url>
 <loc>https://beagle.chat/en/docs/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://beagle.chat/en/docs/" />
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://beagle.chat/zh/docs/" />
