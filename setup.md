@@ -171,6 +171,8 @@ Run it every 15 minutes. Linux, in `crontab -e`:
 */15 * * * * $HOME/beagle-check.sh >>$HOME/beagle-check.log 2>&1
 ```
 
+No `crontab` on the computer? Use the scheduler of your own tool, or a systemd timer.
+
 macOS: save as `~/Library/LaunchAgents/chat.beagle.check.plist`, then run
 `launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/chat.beagle.check.plist`.
 
